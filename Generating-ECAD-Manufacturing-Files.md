@@ -38,7 +38,7 @@ Bill of Material with all the needed components.
 -	Set the rest of the options as followed:
 
 
-Figure 1
+_Figure 1_
 
 -	Press “Plot”
 -	If you get asked to refill the zone-fills, because they are out of date, do so.
@@ -49,7 +49,7 @@ Figure 1
 -	(Change Drill unit to Inches, if you need imperial measurements).
 
 
-Figure 2
+_Figure 2_
 -	KiCAD now generates the PTH and NPTH files and stores them in the above specified path.
 -	You should now have a full set of Gerber files, ready to send to a PCB manufacturer.
 
@@ -62,7 +62,7 @@ Figure 2
 -	(Change Units to Inches if you need imperial measurements).
 
 
-Figure 3
+_Figure 3_
 -	Press “Generate Position Files”
 -	KiCAD now generates the Pick and Place files and stores them in the above specified path.
 
